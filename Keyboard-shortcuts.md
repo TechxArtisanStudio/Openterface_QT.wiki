@@ -4,7 +4,6 @@
 | **Ctrl+Q** | Close Application |
 | **Ctrl+P** | Open Preferences |
 | **Ctrl+U** | Check for Updates |
-| **F1** | About Dialog |
 | **Alt+F11** | Toggle Full-Screen Mode |
 
 #### **Device & Environment Management**
