@@ -38,18 +38,16 @@ The Mini-KVM enumerates as three USB functions:
 |---|---|---|
 | Video capture (webcam) | MS2109 / MS2109S / MS2130S | Built-in Windows UVC — **no install needed** |
 | Serial (COM port) | **CH340** | **CH340/CH341 driver required** |
-| Serial (COM port) | CH9329 | Built-in Windows driver — **no install needed** |
 | Serial (COM port) | CH32V208 | Built-in Windows CDC-ACM driver — **no install needed** |
 | HID (firmware / register access) | — | Built-in Windows HID — **no install needed** |
 
-Only the **CH340** serial chip needs a separate driver install. The CH9329 and CH32V208 are recognized by Windows out of the box.
+Only the **CH340** serial chip needs a separate driver install. The CH32V208 is recognized by Windows out of the box.
 
 ### What you'll see in Device Manager
 
 | Chip | Before driver install | After driver install |
 |---|---|---|
 | **CH340** | `USB2.0-Serial` under *Other devices* (no COM port) | `USB-SERIAL CH340 (COMx)` under *Ports (COM & LPT)* |
-| **CH9329** | Appears as a COM port automatically | Same — no action needed |
 | **CH32V208** | `USB Serial Device` under *Ports (COM & LPT)* | Same — no action needed |
 
 If your device has a CH340 chip and the driver is not yet installed, follow the steps below.
