@@ -7,7 +7,6 @@ This guide walks through setting up a Windows host to run (and optionally build)
 | Windows 10 | x64 | ✅ Supported |
 | Windows 11 | x64 | ✅ Supported |
 | Windows 11 | ARM64 | ✅ Supported |
-| Windows 11 22H2 | x64 | ⚠️ May need manual CH340 driver install |
 
 ---
 
