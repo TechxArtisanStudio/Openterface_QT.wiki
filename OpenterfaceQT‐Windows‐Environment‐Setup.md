@@ -155,25 +155,7 @@ For the full static Qt + FFmpeg build, see the CI workflow: [`.github/workflows/
 
 ---
 
-## 5. Installer Packaging Notes
-
-Two installer formats are maintained in the repo:
-
-| Format | File | Notes |
-|---|---|---|
-| Inno Setup | [`installer.iss`](https://github.com/TechxArtisanStudio/Openterface_QT/blob/main/installer.iss) | Recommended for most users |
-| NSIS | [`installer.nsi`](https://github.com/TechxArtisanStudio/Openterface_QT/blob/main/installer.nsi) | Alternative |
-
-Both installers:
-- Bundle the CH340 driver
-- Register the application in Add/Remove Programs
-- Create Start Menu shortcuts
-
-The application itself does **not** require admin elevation to run — device access is granted through the standard Windows HID and COM port APIs.
-
----
-
-## 6. Troubleshooting
+## 5. Troubleshooting
 
 ### Keyboard / Mouse not responding
 
