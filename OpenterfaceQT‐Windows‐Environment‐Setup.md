@@ -68,7 +68,23 @@ The installer normally handles this. If the serial device shows as `USB2.0-Seria
 
 ---
 
-## 3. Verify the Setup
+## 3. Permissions
+
+The Mini-KVM's video capture appears to Windows as a webcam. Windows privacy settings can block camera access — including for desktop apps — even after the driver is installed correctly.
+
+Open **Settings → Privacy & security → Camera access** and make sure all three of these are **On**:
+
+| Setting | Why it's needed |
+|---|---|
+| **Camera access** (master toggle) | Enables camera devices system-wide. If this is off, no app can use any camera. |
+| **Let apps access your camera** | Allows apps to enumerate and open camera devices. |
+| **Let desktop apps access your camera** | Allows classic Win32 / desktop apps — like Openterface QT — to open the camera. Openterface is a desktop app, not a Microsoft Store app, so this toggle is the one that actually gates it. |
+
+If the app launches but shows a black / blank video preview while the driver is fine, the most common cause is one of these toggles being off.
+
+---
+
+## 4. Verify the Setup
 
 1. Plug the Mini-KVM into the Windows host via USB.
 2. Connect the target machine's HDMI output to the Mini-KVM's HDMI input.
@@ -79,7 +95,7 @@ If the video works but keyboard/mouse do not, the CH340 driver is the usual caus
 
 ---
 
-## 4. Build from Source (Developers)
+## 5. Build from Source (Developers)
 
 Only needed if you want to modify the code or build for ARM64.
 
@@ -155,7 +171,7 @@ For the full static Qt + FFmpeg build, see the CI workflow: [`.github/workflows/
 
 ---
 
-## 5. Troubleshooting
+## 6. Troubleshooting
 
 ### Keyboard / Mouse not responding
 
@@ -167,8 +183,8 @@ For the full static Qt + FFmpeg build, see the CI workflow: [`.github/workflows/
 ### Video capture not detected
 
 1. Check **Device Manager → Cameras** (or *Imaging Devices*) — the MS2109 should appear as a webcam.
-2. If not, try a different USB cable/port.
-3. Windows may prompt for driver permission the first time — allow it.
+2. If the device is listed but the preview is black / blank, check **Settings → Privacy & security → Camera access** — all three toggles must be On (see §3).
+3. If the device is missing entirely, try a different USB cable/port.
 
 ### "Application was unable to start correctly (0xc000007b)"
 
