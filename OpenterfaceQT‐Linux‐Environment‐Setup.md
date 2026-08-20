@@ -1,5 +1,3 @@
-# Openterface QT — Linux Environment Setup
-
 This guide walks through setting up a Linux host to run (and optionally build) Openterface QT.
 
 ## Supported Distributions
