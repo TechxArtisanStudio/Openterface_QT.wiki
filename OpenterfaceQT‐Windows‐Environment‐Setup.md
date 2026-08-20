@@ -1,5 +1,3 @@
-# Openterface QT — Windows Environment Setup
-
 This guide walks through setting up a Windows host to run (and optionally build) Openterface QT.
 
 ## Supported Windows Versions
