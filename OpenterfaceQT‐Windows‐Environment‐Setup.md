@@ -6,8 +6,8 @@ This guide walks through setting up a Windows host to run (and optionally build)
 |---|---|---|
 | Windows 10 | x64 | ✅ Supported |
 | Windows 11 | x64 | ✅ Supported |
+| Windows 11 | ARM64 | ✅ Supported |
 | Windows 11 22H2 | x64 | ⚠️ May need manual CH340 driver install |
-| Windows on ARM | ARM64 | ⚠️ Build from source (MSYS2) |
 
 ---
 
@@ -16,15 +16,18 @@ This guide walks through setting up a Windows host to run (and optionally build)
 ### Option A — Installer (recommended)
 
 1. Download the latest installer from the [Releases page](https://github.com/TechxArtisanStudio/Openterface_QT/releases):
-   - `openterfaceQT_windows_amd64_installer.exe`
+   - x64: `openterfaceQT_windows_amd64_installer.exe`
+   - ARM64: `openterfaceQT_windows_arm64_installer.exe`
 2. Run it — drivers and the application are installed automatically.
 3. Launch **Openterface Mini-KVM** from the Start Menu.
 
 ### Option B — Portable
 
-1. Download `openterfaceQT_windows_amd64_portable.exe` from the Releases assets.
+1. Download from the Releases assets:
+   - x64: `openterfaceQT_windows_amd64_portable.exe`
+   - ARM64: `openterfaceQT_windows_arm64_portable.exe`
 2. Run it directly, or extract and run `openterfaceQT.exe`.
-3. No system changes — safe to run from a USB drive.
+3. No system changes — safe to run from a USB drive. The ARM64 portable build is fully static and has no runtime DLL dependencies.
 
 ---
 
@@ -79,7 +82,9 @@ Only needed if you want to modify the code or build for ARM64.
 3. Clone this repository.
 4. Open the project in Qt Creator, build, run.
 
-### Option B — MSYS2 (ARM64, static build)
+### Option B — MSYS2 (ARM64, local build)
+
+> **Most users on Windows 11 ARM do not need to build from source.** Pre-built ARM64 binaries (installer + portable `.exe`) are on the Releases page — see §1. Build locally only if you want to modify the code.
 
 The CI workflows build a fully static ARM64 executable using the MSYS2 **CLANGARM64** environment.
 
