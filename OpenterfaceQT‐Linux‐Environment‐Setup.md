@@ -9,7 +9,7 @@ This guide walks through setting up a Linux host to run (and optionally build) O
 | Fedora | 42+ | x64, ARM64 | `.rpm` available |
 | Linux Mint | 21.3+ | x64 | `.deb` available |
 | openSUSE | Tumbleweed | x64 | `.rpm` available |
-| Arch Linux | Rolling | x64, ARM64 | Build from source only |
+| Arch Linux | Rolling | x64, ARM64 | ✅ Supported — native `.pkg.tar.zst` (see [Arch Linux Installation](Arch-Linux-Installation)) |
 | Raspberry Pi OS | 64-bit | ARM64 | ✅ Supported |
 | Raspberry Pi OS | 32-bit | ARM32 | ❌ Not supported (Qt too old) |
 | NixOS | 25.11+ | x64, ARM64 | Nix flake available |
